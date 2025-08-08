@@ -1,0 +1,43 @@
+#register-container {
+    width: 400px;
+    margin: 100px auto 0 auto;
+    text-align: center;
+}
+#register-container .links {
+    display: flex;
+    justify-content: flex-end;
+}
+#register-container .btn {
+    width: 100%;
+}
+#register-container .captcha-wrapper {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.captcha-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.captcha-input {
+  flex: 1;
+}
+
+.captcha-btn {
+  white-space: nowrap;
+}
+
+#login-container {
+    width: 400px;
+    margin: 100px auto 0 auto;
+    text-align: center;
+}
+#login-container .links {
+    display: flex;
+    justify-content: space-between;
+}
+#login-container .btn {
+    width: 100%;
+}

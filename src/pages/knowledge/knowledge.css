@@ -1,0 +1,199 @@
+/* 知识页面整体布局 */
+.knowledge-page {
+  display: flex;
+  height: 100vh;
+  background-color: #fafafa;
+}
+
+/* 左侧边栏 */
+.knowledge-sidebar {
+  width: 280px;
+  background-color: #fff;
+  border-right: 1px solid #e8e8e8;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.sidebar-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e8e8e8;
+  background-color: #fafafa;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+/* 树形目录样式 */
+.tree-node {
+  font-size: 14px;
+}
+
+.tree-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  user-select: none;
+}
+
+.tree-item:hover {
+  background-color: #f5f5f5;
+}
+
+.tree-item.selected {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+
+.tree-icon {
+  margin-right: 8px;
+  font-size: 16px;
+  width: 16px;
+  text-align: center;
+}
+
+.tree-title {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tree-children {
+  margin-left: 0;
+}
+
+/* 右侧主内容区域 */
+.knowledge-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 空内容状态 */
+.empty-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #8c8c8c;
+}
+
+.empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.empty-text {
+  font-size: 16px;
+  color: #8c8c8c;
+}
+
+/* 文档内容区域 */
+.document-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.document-header {
+  padding: 24px 32px 16px;
+  border-bottom: 1px solid #e8e8e8;
+  background-color: #fff;
+}
+
+.document-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.document-body {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+  background-color: #fff;
+}
+
+/* Markdown内容样式 */
+.markdown-content {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #262626;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background: none;
+  border: none;
+  outline: none;
+  resize: none;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* 滚动条样式 */
+.sidebar-content::-webkit-scrollbar,
+.document-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-content::-webkit-scrollbar-track,
+.document-body::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb,
+.document-body::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:hover,
+.document-body::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .knowledge-page {
+    flex-direction: column;
+  }
+  
+  .knowledge-sidebar {
+    width: 100%;
+    height: 200px;
+    border-right: none;
+    border-bottom: 1px solid #e8e8e8;
+  }
+  
+  .document-header {
+    padding: 16px 20px;
+  }
+  
+  .document-header h1 {
+    font-size: 24px;
+  }
+  
+  .document-body {
+    padding: 20px;
+  }
+}
