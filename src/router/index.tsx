@@ -6,6 +6,7 @@ import Settings from "../components/home/Settings";
 import Home from "../pages/home";
 import { Login } from "../pages/Login";
 import { Register } from "../pages/Register";
+import KnowledgeDetail from "../pages/knowledge/[id]";
 
 const routes = [
   {
@@ -23,6 +24,10 @@ const routes = [
   {
     path: "update_password",
     // element: <UpdatePassword />,
+  },
+  {
+    path: "knowledge/:id",
+    element: <KnowledgeDetail />,
   },
   {
     path: "home",
